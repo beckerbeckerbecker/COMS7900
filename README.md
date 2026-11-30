@@ -1,56 +1,36 @@
-# Enchanted Kingdoms
+# Enchanted Kingdoms — Computational Modeling and Storytelling
 
-A simulation and storytelling project exploring dynamic systems through narrative-driven educational tools.
+A research and educational simulation project combining dynamic systems, numerical modeling, and narrative design. This repository originated as COMS7900 coursework and contains both Enchanted Kingdoms and gravitational simulation experiments.
 
-## Repository Structure
-- **code/notebooks/**: Jupyter notebooks for simulation and analysis.
-- **docs/**: Project documentation, including assignments and rubrics.
-- **storybook/**: Placeholder for narrative elements (currently empty).
-- **visuals/**: Organized folders for graphs and animations (currently empty).
-- **archive/**: Contains older or unused materials for reference.
+## Repository contents
 
-## Current Contents
-- Jupyter Notebooks: Simulation notebooks located in `code/notebooks/` (e.g., `EK2.ipynb`).
-- Documentation: Includes `assignment.md` and `rubric.md` in `docs/`.
+| Path | Purpose |
+| --- | --- |
+| `code/notebooks/EK2.ipynb`, `EK2_1.ipynb` | Enchanted Kingdoms simulation notebooks |
+| `code/ODE/three_body_model.py` | Gravitational modeling code |
+| `code/three_body_simulation.py` | Two-body gravitational integration prototype using SciPy |
+| `code/notebooks/three_body_problem.ipynb` | Empty notebook placeholder |
+| `docs/` | Original assignment, rubric, numerical findings and notes |
+| `narratives/`, `storybook/` | Narrative outlines and storybook drafts |
+| `archive/` | Earlier Enchanted Kingdoms and linear algebra materials |
+| `MILESTONES.md` | Original project roadmap |
 
-## Getting Started
-1. Clone the repository:
-   ```bash
-   git clone git@github.com:beckerbeckerbecker/COMS7900.git
+## Getting started
 
-   ## Planned Additions
-The following sections will be added to the repository as the project progresses:
+Clone the repository:
 
-1. **Three Body Problem Simulation**:
-   - A Jupyter notebook (`three_body_problem.ipynb`) to simulate and analyze the Three Body Problem.
+```bash
+git clone https://github.com/beckerbeckerbecker/COMS7900.git
+cd COMS7900
+```
 
-2. **Children's Book Extension**:
-   - A narrative markdown file (`childrens_book.md`) to explore storybook-inspired elements.
+The Python scripts and notebooks are research prototypes. Review their imports and assumptions before running; a complete tested environment has not yet been established.
 
-3. **Tintin-Inspired Narrative**:
-   - A markdown file (`tintin_extension.md`) integrating narrative themes inspired by Tintin.
+## Project direction
 
-These components will be integrated into their respective directories when ready.
+- Develop and validate the Enchanted Kingdoms simulation.
+- Separate gravitational modeling into a dedicated project when its scope is established.
+- Document numerical methods, assumptions, and reproducible experiments.
+- Explore narrative-driven educational applications and visualizations.
 
-## Repository Structure
-- **code/ODE/**: Python scripts for ODE simulations (e.g., Three Body Problem).
-- **code/notebooks/**: Jupyter notebooks for interactive analysis.
-- **storybook/**: Drafts for Children's Book and Tintin-inspired content.
-- **docs/**: Notes and supporting documents.
-- **visuals/**: Graphs and animations from simulations.
-
-- # Tintin Three Body Problem Project
-
-This repository combines simulation and narrative elements inspired by the Three Body Problem and Tintin's investigative adventures.
-
-## Repository Structure
-- `code/`: Python scripts for simulations and visualizations.
-- `narratives/`: Story outline and project narrative.
-- `docs/`: Documentation of findings and numerical methods.
-- `assets/`: Visuals, images, and animations.
-
-## How to Use
-1. Clone this repository: `git clone https://github.com/your-repo-name.git`
-2. Navigate to the `code/` folder and run the simulation scripts using Python.
-3. Explore the narrative and findings in the `narratives/` and `docs/` folders.
-
+Historical coursework and creative drafts are retained as research context. Planned work is not presented as completed research.
